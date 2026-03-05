@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "implied-vol",
+      "name": "Implied Volatility & Smile",
+      "short_description": "Invert the Black-Scholes formula to extract market-implied volatilities. Observe the volatility smile, skew, and term structure across strikes and maturities.",
+      "task": "volatility",
+      "subcategory": "surface",
+      "tags": ["implied-vol", "smile", "skew"],
+      "year_introduced": 1973,
+      "key_paper": "Black & Scholes (1973), Latane & Rendleman (1976)",
+      "complexity": "intermediate",
+      "use_cases": ["Market sentiment extraction", "Volatility surface construction", "Model calibration"],
+      "related_models": ["black-scholes", "local-vol", "heston"]
+    }
+  ]
+}
